@@ -4,6 +4,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import Counter from './counter'
 import Baller from './baller'
+import Library from './library'
 
 function App() {
   function handleClick(){
@@ -16,10 +17,16 @@ const handleClick5 = (num)=>{
   const newNum=num+5;
   alert(newNum);
 }
+const books=[
+  {id:1,name:'physics',price:250},
+  {id:2,name:'chemistry',price:250},
+  {id:3,name:'biology',price:250}
+]
   return (
-    <>      
+    <>  
+    {/* <Library books={books}></Library>    
       <h1>Vite + React</h1>
-      <Baller></Baller>
+      <Baller></Baller> */}
       
       <Counter></Counter>
       <button onClick={handleClick}>Click me</button>
